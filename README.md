@@ -5,6 +5,7 @@
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
 # Date : 
+04-11-2026
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -28,7 +29,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="715" height="640" alt="image" src="https://github.com/user-attachments/assets/bb0f3410-eb36-4e46-ac7b-97bec9fd2016" />
+
 # Output:
+<img width="434" height="135" alt="image" src="https://github.com/user-attachments/assets/0a6d0478-bf60-4f8b-a672-5da9eccdb57d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -38,6 +43,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # Ex.No:12
   Develop a C program to read a matrix and find its saddle point. A saddle point is an element that is the minimum in its row and also the maximum in its column. If such an element exists, display its position and value.
 # Date : 
+04-11-2026
 # Aim:
   To develop a C program that inputs a matrix, checks each row for its minimum element, verifies whether that element is also the maximum in its corresponding column, and displays the saddle point and its position if it exists.
 # Algorithm:
@@ -67,7 +73,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="566" height="833" alt="image" src="https://github.com/user-attachments/assets/9692e897-c475-4b85-88ec-f0f7488eff3a" />
+
 # Output:
+<img width="394" height="117" alt="image" src="https://github.com/user-attachments/assets/db97fa4f-a7d8-44bb-b422-5c5f43462314" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -101,7 +111,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="551" height="545" alt="image" src="https://github.com/user-attachments/assets/9a248445-3a2b-499c-b227-e121d0daac0c" />
+
 # Output:
+<img width="426" height="97" alt="image" src="https://github.com/user-attachments/assets/98271c98-1bc4-41d5-a7fb-8363f15af4f0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -110,6 +124,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
 # Date : 
+04-11-2026
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
@@ -135,7 +150,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="555" height="642" alt="image" src="https://github.com/user-attachments/assets/65427c48-fbd0-488d-b105-1eeb3af89341" />
+
 # Output:
+<img width="244" height="126" alt="image" src="https://github.com/user-attachments/assets/75a12eb4-6598-4f48-9ddc-6c76c1a4e08d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -145,6 +164,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # Ex.No:15
   Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Date : 
+04-11-2026
 # Aim:
   To formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Algorithm:
@@ -169,7 +189,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8: 
   Stop
 # Program:
+<img width="616" height="798" alt="image" src="https://github.com/user-attachments/assets/278c806c-b458-4dc0-ba6c-cb3b95890e5d" />
+
 # Output:
+<img width="602" height="141" alt="image" src="https://github.com/user-attachments/assets/837a691f-fbf7-4ff4-99e8-cd500d9dc119" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
